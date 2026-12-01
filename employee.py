@@ -1,5 +1,5 @@
 name = input("Enter employee name: ")
-name=input("enter another employee name:")
+name=input("enter employee name:")
 working = int(input("Enter total working days: "))
 attended = int(input("Enter days attended: "))
 
